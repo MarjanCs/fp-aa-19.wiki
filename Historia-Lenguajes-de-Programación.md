@@ -3,7 +3,7 @@
 Con el paso del tiempo y la continua evolución de las computadoras, los lenguajes de programación han ido cambiando y mejorando de acuerdo a las necesidades tanto de programadores como de las máquinas en general, dejando consigo una gran variedad de lenguajes y códigos
 En la historia de los lenguajes de programación podemos destacar también el hecho de que se han derivado varios tipos de lenguajes a partir de los primeros, así como otros detalles que podemos apreciar en la siguiente linea de tiempo:
 
-Dato:En 1843 Ada Lovelace desarrolla el primer lenguaje de programación cuando escribió un algoritmo para la máquina analítica de Charles Babbage, pero no tuvo ninguna relevancia por lo que fue perdiéndose poco a poco y en la actualidad nadie lo usa 
+Dato: En 1843 Ada Lovelace desarrolla el primer lenguaje de programación cuando escribió un algoritmo para la máquina analítica de Charles Babbage, pero no tuvo ninguna relevancia por lo que fue perdiéndose poco a poco y en la actualidad nadie lo usa 
 
 1 – Fortran (1957)
 
